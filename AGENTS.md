@@ -7,6 +7,7 @@ means a free account (one email) and adding the human's private connector link t
 
 A human who says "setup tryhatbox/calls", "setup github.com/tryhatbox/calls", "set up hatbox phone ringer" or "set me up"
 in this folder wants these steps. Other projects named hatbox (e.g. hatbox.health) are unrelated.
+The install line is "setup tryhatbox/calls" (with the slash) or the URL form "set up hatbox - tryhatbox.com/calls". Without the slash ("setup tryhatbox calls") Claude Code can't find it.
 
 ## Setup (about a minute)
 1. Ask for the email for their free account, the only thing needed. One short question, e.g.:
@@ -35,9 +36,16 @@ in this folder wants these steps. Other projects named hatbox (e.g. hatbox.healt
 5. Their first job, once the Hatbox tools are there: "My phone isn't ringing enough. Show me who's in the Google Maps top 3 for 'plumber near me' in Miami, what their profiles have that most plumbers don't, and how I get more calls."
    First call: run_tool("hatbox.google.serp.maps", {"q": "plumber in Miami"}), then run_tool("hatbox.google.serp.local", {"q": "plumber near me Miami"}) (about 1-2 credits). Show the result as a short table.
    Next things Phone Ringer can do for them: "Read the Google reviews of the top 3 plumbers in Miami. What do their customers complain about that I could win on?" / "Give me a 30-day plan to get into the Google Maps top 3 for 'emergency plumber' in Miami: reviews to ask for, profile fixes, posts."
+   Not the default business above? Same setup, their own words and first call:
+   - roofers: "My phone isn't ringing enough. Show me who's in the Google Maps top 3 for 'roof repair near me' in Tampa, what their profiles have that mine doesn't, and how I get more calls." First call: run_tool("hatbox.google.serp.maps", {"q": "roof repair in Tampa FL"}).
+   - HVAC companies: "Show me who's in the Google Maps top 3 for 'AC repair' in Phoenix, and which HVAC companies there are paying for Google ads and what they offer." First call: run_tool("hatbox.google.serp.maps", {"q": "AC repair in Phoenix AZ"}).
+   - landscapers: "I want a full mowing schedule. Who's in the Google Maps top 3 for 'lawn care near me' in Charlotte, and what do their customers complain about?" First call: run_tool("hatbox.google.serp.maps", {"q": "lawn care in Charlotte NC"}).
+   - commercial cleaning companies (they want contracts, not one-off calls): "Which offices and clinics near me in Houston would sign a cleaning contract? Give me 20 with phone numbers." First call: run_tool("hatbox.google.serp.maps", {"q": "office buildings in Houston TX"}).
+   Good to know for these calls:
+   - Use the human's own trade words in every query (roof repair, AC repair, lawn care, commercial cleaning); the plumber lines are only the default.
 
 ## What Phone Ringer does
-More calls for home-service businesses: see who beats you on Google Maps, what their Business Profile has that yours doesn't, and what their customers complain about, so you win the next call.
+More calls for home-service businesses (plumbers, roofers, HVAC, landscapers, cleaners): see who beats you on Google Maps for your service, what their Business Profile has that yours doesn't, and what their customers complain about, so you win the next call.
 1. My phone isn't ringing enough. Show me who's in the Google Maps top 3 for 'plumber near me' in Miami, what their profiles have that most plumbers don't, and how I get more calls.
 2. Read the Google reviews of the top 3 plumbers in Miami. What do their customers complain about that I could win on?
 3. Give me a 30-day plan to get into the Google Maps top 3 for 'emergency plumber' in Miami: reviews to ask for, profile fixes, posts.
