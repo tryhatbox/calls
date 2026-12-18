@@ -1,0 +1,6 @@
+# your private connector link must never be committed: project-scope agent configs stay local
+.mcp.json
+.cursor/
+.codex/
+.env
+.DS_Store

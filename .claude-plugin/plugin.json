@@ -1,0 +1,18 @@
+{
+  "name": "hatbox-calls",
+  "version": "1.0.0",
+  "description": "More calls for home-service businesses: see who beats you on Google Maps, what their Business Profile has that yours doesn't, and what their customers complain about, so you win the next call. Say \"set up hatbox phone ringer\" after installing.",
+  "author": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "homepage": "https://tryhatbox.com/calls",
+  "repository": "https://github.com/tryhatbox/calls",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "hatbox",
+    "mcp",
+    "local-seo"
+  ]
+}
